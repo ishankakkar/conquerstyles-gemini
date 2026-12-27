@@ -1,6 +1,6 @@
 # ConquerStyles
 
-ConquerStyles gives your AI one consistent style across everything it makes. Its MCP server (https://mcp.conquerstyles.com/mcp) holds the catalogue of finished pieces and kits, the style tokens and the checkers. Sign in in the browser when the client asks. Use finished pieces and kits as they are with the style's tokens; do not redesign them from scratch. Every workflow: read the style, apply it, check with the ConquerStyles tools, fix, check again.
+ConquerStyles gives your AI one consistent style across everything it makes. Its MCP server (https://mcp.conquerstyles.com/mcp) holds website components, templates and UI kits, the style tokens, the checkers, analytics, forms, uptime and app releases. Sign in in the browser when the client asks. Use the components and kits as they are with the style's tokens; do not redesign them from scratch. Every workflow: read the style, apply it, check with the ConquerStyles tools, fix, check again.
 
 ## Skills
 Each skill is a workflow file. When a task matches, read `skills/<name>/SKILL.md` (relative to this extension) and follow it.

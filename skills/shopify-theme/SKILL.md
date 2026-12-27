@@ -5,7 +5,7 @@ description: Use when the user has a Shopify store and wants it to match their s
 
 # Shopify theme
 
-State the limit first: the ConquerStyles MCP does not return a ready Shopify theme zip. It returns the style as tokens and files that you apply to the user's theme. Do not claim otherwise.
+Two ways. ConquerStyles has one ready Shopify theme, Glaze, which takes the credits of a full template: `find` with `query` shopify theme, then `restyle` with its `id`, `kind` theme and `style_id`; write the files and follow the read-me among them, which covers adding the theme to the store. It is that one theme, so say so. For a theme the user already has, or wants instead, follow the steps below: they give the style as tokens and files that you apply to their theme.
 
 ## Steps
 1. Pick the style: `list_styles` (or the user's client name).

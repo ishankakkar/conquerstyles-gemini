@@ -1,7 +1,7 @@
 {
   "name": "conquerstyles",
   "version": "1.2.10",
-  "description": "One consistent style across everything your AI makes: build pages from finished pieces and kits, save a style from your own code or a look you show, re-skin, edit site content, make a brand, launch and measure. Connects to the ConquerStyles MCP.",
+  "description": "One consistent style across everything your AI makes. 2,800+ UI components, animations and website templates, a design crawler, analytics, hosted forms, uptime and app releases in one subscription. MCP server for Claude, ChatGPT, Cursor. Free plan.",
   "mcpServers": {
     "conquerstyles": {
       "httpUrl": "https://mcp.conquerstyles.com/mcp"

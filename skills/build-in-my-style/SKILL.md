@@ -34,7 +34,7 @@ The checks are advice. If a fail cannot be fixed, say so to the user in plain wo
 - What you built and which style it follows.
 - What is left for them: real copy, images, anything you could not fill.
 - Anything that took credits, or still fails a check, in one plain line each.
-- When a page carries the ConquerStyles analytics tag: say so, and that you can take it out. Pages from `get` hold it when the account has a site there; `analytics` off leaves it out.
+- When a page carries the ConquerStyles analytics tag: say so, and that you can take it out. The pages of a kit from `get` hold it when the account has a site there; `analytics` off leaves it out.
 
 ## Long replies
 `get` and `restyle` send the files in one reply when they fit (`complete: true`). When `complete` is false no file has come yet: call the same tool again the same way, once for each line of `fetch_plan`, with `file` set to that line, and write each file at its path. A name ending `#2/3` is part 2 of 3 of one file: join the parts in order with nothing between them (decode base64 parts first). If a reply carries `next` with more files, fetch those too. This costs nothing more. `restyle` sends only the files the style changed: call `get` for the item first, then write the `restyle` files over them.
